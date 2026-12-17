@@ -1,0 +1,50 @@
+{
+	"FileVersion": 3,
+	"Version": 3,
+	"VersionName": "0.3.0",
+	"FriendlyName": "OpenTide Water Kit",
+	"Description": "Free, open-source (MIT) cinematic water kit: pools, spills, wakes, and simulated shore water with foam that travels with the waves.",
+	"Category": "Rendering",
+	"CreatedBy": "DPD Studio",
+	"CreatedByURL": "https://github.com/dpdstudiohq",
+	"DocsURL": "https://github.com/dpdstudiohq/OpenTide",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/dpdstudiohq/OpenTide/issues",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "Niagara",
+			"Enabled": true
+		},
+		{
+			"Name": "NiagaraFluids",
+			"Enabled": true
+		},
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true
+		},
+		{
+			"Name": "EditorScriptingUtilities",
+			"Enabled": true
+		},
+		{
+			"Name": "Water",
+			"Enabled": true
+		}
+	],
+	"EngineVersion": "5.8.0",
+	"Modules": [
+		{
+			"Name": "OT_KitTools",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}
