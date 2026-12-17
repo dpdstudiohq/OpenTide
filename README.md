@@ -4,7 +4,7 @@
 
 **[Download the ready-to-use version for Unreal 5.8 on Windows](https://github.com/dpdstudiohq/OpenTide/releases/latest)**, no compiling needed.
 
-**[Watch the 2-minute tutorial on YouTube](https://youtu.be/dBpZ_s_Cdxc)**: install, first beach and the foam dial.
+**[Watch the 2-minute tutorial on YouTube](https://youtu.be/sdjdBYXQOYw)**: install, first beach and the foam dial.
 
 A free, open-source (MIT) water kit for Unreal Engine 5.8 on Windows.
 Made for cinematic shots: a simulated shore with foam that travels with the waves, pools and ponds, terrace spills and falls,
